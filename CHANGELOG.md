@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.9.4] - 2026-12-28
+
+### Documentation
+
+- Build the [documentation site](https://ikelaiah.github.io/stringkit-fp/) and offline ZIP with DocSprout 1.21.3. The string library API and behavior are unchanged.
+
 ## [1.9.3] - 2026-09-22
 
 ### Documentation
