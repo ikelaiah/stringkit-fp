@@ -8,7 +8,7 @@
 [![Lazarus](https://img.shields.io/badge/Lazarus-4.0+-blue.svg)](https://www.lazarus-ide.org/)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE.md)
 [![CI](https://github.com/ikelaiah/stringkit-fp/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ikelaiah/stringkit-fp/actions/workflows/ci.yml)
-[![Version](https://img.shields.io/badge/Version-1.9.4-blueviolet.svg)](https://github.com/ikelaiah/stringkit-fp/releases/tag/v1.9.4)
+[![Version](https://img.shields.io/badge/Version-1.9.5-blueviolet.svg)](https://github.com/ikelaiah/stringkit-fp/releases/tag/v1.9.5)
 [![Part of FP Toolkit](https://img.shields.io/badge/part%20of-FP%20Toolkit-1D3EC2.svg)](https://ikelaiah.github.io/fp-toolkit/)
 
 Practical string handling for Free Pascal and Lazarus: cleaning, identifier case conversion, validation, encoding, regex extraction, approximate matching, and readability helpers. It has no third-party runtime dependencies.

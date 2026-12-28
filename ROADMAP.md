@@ -33,6 +33,10 @@ StringKit-FP concentrates on focused string-level transformations, matching, val
 
 ## 3. Completed releases
 
+### v1.9.5
+
+- Added a style picker to the online documentation and offline ZIP.
+
 ### v1.9.4
 
 - Updated the documentation site and offline archive builder to DocSprout 1.21.3.

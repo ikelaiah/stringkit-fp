@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.9.5] - 2026-12-28
+
+### Documentation
+
+- Readers can switch between Classic, Paper, E-ink and Glassmorphic in the documentation header. Classic remains the default.
+
 ## [1.9.4] - 2026-12-28
 
 ### Documentation
