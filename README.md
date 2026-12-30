@@ -95,7 +95,7 @@ The documentation site is built with [DocSprout](https://github.com/ikelaiah/doc
 Install DocSprout and preview the site locally:
 
 ```text
-python -m pip install "https://github.com/ikelaiah/docsprout/archive/refs/tags/v1.21.3.zip"
+python -m pip install "https://github.com/ikelaiah/docsprout/archive/refs/tags/v1.22.0.zip"
 python -m docsprout serve
 ```
 

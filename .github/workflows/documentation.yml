@@ -27,7 +27,7 @@ jobs:
       - name: Install DocSprout
         run: |
           python3 -m venv .docsprout
-          .docsprout/bin/python -m pip install --disable-pip-version-check "https://github.com/ikelaiah/docsprout/archive/refs/tags/v1.21.3.zip"
+          .docsprout/bin/python -m pip install --disable-pip-version-check "https://github.com/ikelaiah/docsprout/archive/refs/tags/v1.22.0.zip"
 
       - name: Validate documentation
         run: |
